@@ -138,16 +138,22 @@ func TestVersion_String(t *testing.T) {
 		want  string
 	}{
 		{
-			want: "v0",
+			major: 0,
+			minor: 0,
+			patch: 0,
+			want:  "v0.0.0",
 		},
 		{
 			major: 1,
-			want:  "v1",
+			minor: 0,
+			patch: 0,
+			want:  "v1.0.0",
 		},
 		{
 			major: 2,
 			minor: 3,
-			want:  "v2.3",
+			patch: 0,
+			want:  "v2.3.0",
 		},
 		{
 			major: 4,
@@ -157,6 +163,7 @@ func TestVersion_String(t *testing.T) {
 		},
 		{
 			major: 7,
+			minor: 0,
 			patch: 8,
 			want:  "v7.0.8",
 		},
