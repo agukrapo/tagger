@@ -125,9 +125,9 @@ func TestTag_asVersion(t *testing.T) {
 func errNotEqual(errStr string, err error) bool {
 	if errStr == "" {
 		return err != nil
-	} else {
-		return err == nil || err.Error() != errStr
 	}
+
+	return err == nil || err.Error() != errStr
 }
 
 func TestVersion_String(t *testing.T) {
